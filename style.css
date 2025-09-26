@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+:root{
+  --bright-orange:hsl(31, 77%, 52%);
+  --dark-cyan: hsl(184, 100%, 22%);
+  --Very-dark-cyan: hsl(179, 100%, 13%);
+  --light-white:hsla(0, 0%, 100%, 0.75);
+  --light-gray:hsl(0, 0%, 95%)
+}
+body{
+  font-size: 15px;
+  font-family: "Lexend Deca", sans-serif;
+  background-color: var(--light-gray);
+}
+
+.container{
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  padding: 0 2rem;
+}
+.row{
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  align-items: center;
+}
+.col:first-child{
+  background-color: var(--bright-orange);
+    border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.col:nth-child(2){
+  background-color: var(--dark-cyan);
+}
+.col:last-child{
+  background-color: var(--Very-dark-cyan);
+    border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.col{
+  padding: 40px;
+}
+.col h2{
+  font-size: 30px;
+  font-family:" big shoulders display", sans-serif;
+  margin: 30px 0;
+  color: var(--light-gray);
+}
+.col p{
+  margin-bottom: 70px;
+  line-height: 1.6;
+  color: var(--light-white);
+}
+.btn{
+background-color: var(--light-gray);
+padding: 12px 25px;
+border-radius: 20px;
+text-decoration: none;
+border: 1px solid var(--light-white);
+}
+.col:first-child .btn{
+  color: var(--bright-orange);
+}
+.col:nth-child(2) .btn{
+  color: var(--dark-cyan);
+}
+.col:last-child .btn{
+  color: var(--Very-dark-cyan);
+}
+.btn:hover{
+  background-color: transparent;
+  color:var(--light-white);
+}
+
+@media (max-width: 800px){
+.row{
+  grid-template-columns: auto;
+}
+.container{
+  padding: 5rem 2rem;
+}
+col:first-child{
+  border-top-right-radius: 10px;
+  border-top-left-radius:10px;
+  border-bottom-left-radius: 0;
+}
+
+.col:last-child{
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 0;
+}
+}
